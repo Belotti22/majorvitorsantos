@@ -1,0 +1,723 @@
+[
+{
+"name": "Bangú",
+"slug": "bangu",
+"lat": -23.64245,
+"lng": -46.52657,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Campestre",
+"slug": "campestre",
+"lat": -23.64044,
+"lng": -46.54549,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Carijós",
+"slug": "carijos",
+"lat": null,
+"lng": null,
+"geoSource": "Coordenada não localizada com segurança; bairro listado sem marcador"
+},
+{
+"name": "Casa Branca",
+"slug": "casa-branca",
+"lat": -23.6611,
+"lng": -46.51954,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Centro",
+"slug": "centro",
+"lat": -23.65792,
+"lng": -46.52644,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Cidade São Jorge",
+"slug": "cidade-sao-jorge",
+"lat": -23.67385,
+"lng": -46.4838,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Condomínio Maracanã",
+"slug": "condominio-maracana",
+"lat": -23.69202,
+"lng": -46.49591,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim",
+"slug": "jardim",
+"lat": -23.64852,
+"lng": -46.53702,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Alvorada",
+"slug": "jardim-alvorada",
+"lat": -23.69358,
+"lng": -46.52476,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Alzira Franco",
+"slug": "jardim-alzira-franco",
+"lat": -23.65216,
+"lng": -46.4998,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Ana Maria",
+"slug": "jardim-ana-maria",
+"lat": -23.62711,
+"lng": -46.49029,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Bela Vista",
+"slug": "jardim-bela-vista",
+"lat": -23.66433,
+"lng": -46.53652,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Bom Pastor",
+"slug": "jardim-bom-pastor",
+"lat": -23.67784,
+"lng": -46.55243,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Cambuí",
+"slug": "jardim-cambui",
+"lat": -23.68596,
+"lng": -46.53731,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Cristiane",
+"slug": "jardim-cristiane",
+"lat": -23.68688,
+"lng": -46.52884,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Ipanema",
+"slug": "jardim-ipanema",
+"lat": -23.68603,
+"lng": -46.503,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Irene",
+"slug": "jardim-irene",
+"lat": -23.7076,
+"lng": -46.50744,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Itapoan",
+"slug": "jardim-itapoan",
+"lat": -23.63262,
+"lng": -46.48962,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Jamaica",
+"slug": "jardim-jamaica",
+"lat": -23.68258,
+"lng": -46.5323,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Las Vegas",
+"slug": "jardim-las-vegas",
+"lat": -23.69871,
+"lng": -46.53038,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Marek",
+"slug": "jardim-marek",
+"lat": -23.67363,
+"lng": -46.49201,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Monções",
+"slug": "jardim-moncoes",
+"lat": null,
+"lng": null,
+"geoSource": "Coordenada não localizada com segurança; bairro listado sem marcador"
+},
+{
+"name": "Jardim Ocara",
+"slug": "jardim-ocara",
+"lat": -23.68291,
+"lng": -46.55085,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Oriental",
+"slug": "jardim-oriental",
+"lat": -23.68756,
+"lng": -46.53433,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Paraíso",
+"slug": "jardim-paraiso",
+"lat": -23.67941,
+"lng": -46.54254,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Progresso",
+"slug": "jardim-progresso",
+"lat": -23.68809,
+"lng": -46.52328,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Santa Cristina",
+"slug": "jardim-santa-cristina",
+"lat": -23.70021,
+"lng": -46.51352,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Santo Alberto",
+"slug": "jardim-santo-alberto",
+"lat": -23.63057,
+"lng": -46.49488,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Santo André",
+"slug": "jardim-santo-andre",
+"lat": -23.70656,
+"lng": -46.5012,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Santo André CDHU",
+"slug": "jardim-santo-andre-cdhu",
+"lat": -23.70469,
+"lng": -46.49369,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Santo Antônio",
+"slug": "jardim-santo-antonio",
+"lat": -23.62979,
+"lng": -46.52291,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Silveira",
+"slug": "jardim-silveira",
+"lat": null,
+"lng": null,
+"geoSource": "Coordenada não localizada com segurança; bairro listado sem marcador"
+},
+{
+"name": "Jardim Stella",
+"slug": "jardim-stella",
+"lat": -23.68217,
+"lng": -46.53634,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Stetel",
+"slug": "jardim-stetel",
+"lat": -23.66924,
+"lng": -46.49931,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Utinga",
+"slug": "jardim-utinga",
+"lat": -23.61862,
+"lng": -46.52035,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim Vila Rica",
+"slug": "jardim-vila-rica",
+"lat": -23.71305,
+"lng": -46.50244,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim das Maravilhas",
+"slug": "jardim-das-maravilhas",
+"lat": -23.62236,
+"lng": -46.51629,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim do Estádio",
+"slug": "jardim-do-estadio",
+"lat": -23.69388,
+"lng": -46.51761,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Jardim do Mirante",
+"slug": "jardim-do-mirante",
+"lat": -23.6941,
+"lng": -46.49049,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Miami Riviera",
+"slug": "miami-riviera",
+"lat": -23.73932,
+"lng": -46.49657,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Paraíso",
+"slug": "paraiso",
+"lat": -23.67451,
+"lng": -46.53394,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Parque Andreense",
+"slug": "parque-andreense",
+"lat": null,
+"lng": null,
+"geoSource": "Coordenada não localizada com segurança; bairro listado sem marcador"
+},
+{
+"name": "Parque Bandeirante",
+"slug": "parque-bandeirante",
+"lat": null,
+"lng": null,
+"geoSource": "Coordenada não localizada com segurança; bairro listado sem marcador"
+},
+{
+"name": "Parque Capuava",
+"slug": "parque-capuava",
+"lat": -23.64329,
+"lng": -46.49052,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Parque Erasmo Assunção",
+"slug": "parque-erasmo-assuncao",
+"lat": -23.64253,
+"lng": -46.50195,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Parque Gerassi",
+"slug": "parque-gerassi",
+"lat": -23.68043,
+"lng": -46.49356,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Parque Industriário",
+"slug": "parque-industriario",
+"lat": -23.66917,
+"lng": -46.50506,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Parque Jaçatuba",
+"slug": "parque-jacatuba",
+"lat": -23.64987,
+"lng": -46.51752,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Parque João Ramalho",
+"slug": "parque-joao-ramalho",
+"lat": -23.64717,
+"lng": -46.50721,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Parque Marajoara",
+"slug": "parque-marajoara",
+"lat": -23.66839,
+"lng": -46.48995,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Parque Novo Oratório",
+"slug": "parque-novo-oratorio",
+"lat": -23.63533,
+"lng": -46.49856,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Parque Oratório",
+"slug": "parque-oratorio",
+"lat": -23.62992,
+"lng": -46.50698,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Parque das Nações",
+"slug": "parque-das-nacoes",
+"lat": -23.63698,
+"lng": -46.52073,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Pinheirinho",
+"slug": "pinheirinho",
+"lat": -23.67698,
+"lng": -46.54024,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Recreio da Borda do Campo",
+"slug": "recreio-da-borda-do-campo",
+"lat": -23.73079,
+"lng": -46.47924,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Santa Maria",
+"slug": "santa-maria",
+"lat": -23.64814,
+"lng": -46.55099,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Santa Terezinha",
+"slug": "santa-terezinha",
+"lat": -23.6364,
+"lng": -46.53254,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Silveira",
+"slug": "silveira",
+"lat": -23.66732,
+"lng": -46.51417,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Sítio Cassaquera",
+"slug": "sitio-cassaquera",
+"lat": -23.69081,
+"lng": -46.49332,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Sítio dos Vianas",
+"slug": "sitio-dos-vianas",
+"lat": -23.70796,
+"lng": -46.51627,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Utinga",
+"slug": "utinga",
+"lat": null,
+"lng": null,
+"geoSource": "Coordenada não localizada com segurança; bairro listado sem marcador"
+},
+{
+"name": "Vila Alice",
+"slug": "vila-alice",
+"lat": -23.66263,
+"lng": -46.54319,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Alpina",
+"slug": "vila-alpina",
+"lat": -23.65237,
+"lng": -46.54168,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Alto de Santo André",
+"slug": "vila-alto-de-santo-andre",
+"lat": -23.62911,
+"lng": -46.52043,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Alzira",
+"slug": "vila-alzira",
+"lat": -23.67442,
+"lng": -46.52055,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila América",
+"slug": "vila-america",
+"lat": -23.66774,
+"lng": -46.50848,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Aquilino",
+"slug": "vila-aquilino",
+"lat": -23.65195,
+"lng": -46.55289,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Assunção",
+"slug": "vila-assuncao",
+"lat": -23.67144,
+"lng": -46.52683,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Bastos",
+"slug": "vila-bastos",
+"lat": -23.65943,
+"lng": -46.53408,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Bela Vista",
+"slug": "vila-bela-vista",
+"lat": -23.68381,
+"lng": -46.52324,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Boa Vista",
+"slug": "vila-boa-vista",
+"lat": -23.67043,
+"lng": -46.53715,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Camilópolis",
+"slug": "vila-camilopolis",
+"lat": -23.62186,
+"lng": -46.52778,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Cecília Maria",
+"slug": "vila-cecilia-maria",
+"lat": -23.68495,
+"lng": -46.51563,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Clarice",
+"slug": "vila-clarice",
+"lat": -23.62443,
+"lng": -46.51368,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Claudio",
+"slug": "vila-claudio",
+"lat": null,
+"lng": null,
+"geoSource": "Coordenada não localizada com segurança; bairro listado sem marcador"
+},
+{
+"name": "Vila Curuçá",
+"slug": "vila-curuca",
+"lat": -23.64433,
+"lng": -46.51662,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Eldízia",
+"slug": "vila-eldizia",
+"lat": -23.68031,
+"lng": -46.52264,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Floresta",
+"slug": "vila-floresta",
+"lat": -23.67214,
+"lng": -46.546,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Francisco Matarazzo",
+"slug": "vila-francisco-matarazzo",
+"lat": -23.63257,
+"lng": -46.51734,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Gilda",
+"slug": "vila-gilda",
+"lat": -23.6728,
+"lng": -46.53819,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Guarani",
+"slug": "vila-guarani",
+"lat": -23.67237,
+"lng": -46.49846,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Guiomar",
+"slug": "vila-guiomar",
+"lat": -23.65731,
+"lng": -46.54354,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Helena",
+"slug": "vila-helena",
+"lat": -23.68022,
+"lng": -46.51507,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Homero Thon",
+"slug": "vila-homero-thon",
+"lat": -23.66663,
+"lng": -46.50278,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Humaitá",
+"slug": "vila-humaita",
+"lat": -23.67294,
+"lng": -46.50334,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila João Ramalho",
+"slug": "vila-joao-ramalho",
+"lat": -23.71161,
+"lng": -46.50532,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Leopoldina",
+"slug": "vila-leopoldina",
+"lat": -23.66763,
+"lng": -46.51747,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Linda",
+"slug": "vila-linda",
+"lat": -23.68719,
+"lng": -46.51881,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Lucinda",
+"slug": "vila-lucinda",
+"lat": -23.62688,
+"lng": -46.51509,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Lutécia",
+"slug": "vila-lutecia",
+"lat": -23.6929,
+"lng": -46.50216,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Luzita",
+"slug": "vila-luzita",
+"lat": -23.70131,
+"lng": -46.50699,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Marina",
+"slug": "vila-marina",
+"lat": -23.6779,
+"lng": -46.51801,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Metalúrgica",
+"slug": "vila-metalurgica",
+"lat": -23.62128,
+"lng": -46.53638,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Palmares",
+"slug": "vila-palmares",
+"lat": -23.64972,
+"lng": -46.56043,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Pinheirinho",
+"slug": "vila-pinheirinho",
+"lat": null,
+"lng": null,
+"geoSource": "Coordenada não localizada com segurança; bairro listado sem marcador"
+},
+{
+"name": "Vila Pires",
+"slug": "vila-pires",
+"lat": -23.67806,
+"lng": -46.50976,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Príncipe de Gales",
+"slug": "vila-principe-de-gales",
+"lat": -23.66169,
+"lng": -46.5515,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Sacadura Cabral",
+"slug": "vila-sacadura-cabral",
+"lat": -23.65654,
+"lng": -46.55685,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Santa Teresa",
+"slug": "vila-santa-teresa",
+"lat": -23.66826,
+"lng": -46.52882,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Scarpelli",
+"slug": "vila-scarpelli",
+"lat": -23.67702,
+"lng": -46.54593,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Suíça",
+"slug": "vila-suica",
+"lat": -23.69703,
+"lng": -46.50031,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila São Pedro",
+"slug": "vila-sao-pedro",
+"lat": -23.64119,
+"lng": -46.52908,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+},
+{
+"name": "Vila Valparaíso",
+"slug": "vila-valparaiso",
+"lat": -23.66783,
+"lng": -46.54734,
+"geoSource": "OpenStreetMap/Nominatim (centroide aproximado do bairro), consulta em 18/12/2026"
+}
+]
